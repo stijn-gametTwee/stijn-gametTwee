@@ -2,8 +2,7 @@
 
 ### A student Game Development
 
-- 🌱 I'm currently learning **C++**
-- 💬 Ask me about **Luau, Node.JS**
+- 🌱 I'm currently learning **How to make games**
 - 📫 How to reach me **stijn_gamet@icloud.com**
 - 👨‍💻 All of my projects are available at **https://github.com/stijn-gametTwee?tab=repositories**
 
